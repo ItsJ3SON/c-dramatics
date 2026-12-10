@@ -9,21 +9,12 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
 
-  "assets": {
+    "assets": {
     "directory": "./site",
     "binding": "ASSETS"
-  }
+  },
 
-  // ── Storage ──────────────────────────────────────────────────────────
-  // The stage door cannot save until this is filled in. Once you have made
-  // the KV namespace in the Cloudflare dashboard, copy its ID and paste the
-  // block below in, directly after the closing brace of "assets" above —
-  // remembering the comma at the end of that line.
-  
-     ,
-     "kv_namespaces": [
-       { "binding": "CONTENT", "id": "52e8283c034e43b59caa14acd8205cd0" }
-  //   ]
-  //
-  // The ID is not a secret; it is only a name for the namespace.
+  "kv_namespaces": [
+    { "binding": "CONTENT", "id": "52e8283c034e43b59caa14acd8205cd0" }
+  ]
 }
