@@ -125,13 +125,6 @@ The password check needs `crypto.subtle`, which browsers only provide over
 https. Every real host gives you that. It will not work on a file opened
 straight off a disk.
 
-## Editing on claude.ai
-
-The claude.ai version of this site uses the same panel, but saves straight to
-a database there and checks your identity through claude.ai, so there is no
-file to download and changes are live immediately. The same files do both; the
-page works out which it is running on.
-
 ## Notes on how it is built
 
 - One idea runs through the design: the page is a dark stage. Gold and blue
