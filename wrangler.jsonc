@@ -1,0 +1,29 @@
+{
+  // C Dramatics — Cloudflare Workers configuration.
+  //
+  // "assets" is the website itself: everything in site/ is served directly,
+  // fast, without running any code. "main" is the small bit of code that
+  // handles /api, which is how the stage door saves what you type.
+
+  "name": "c-dramatics",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS"
+  }
+
+  // ── Storage ──────────────────────────────────────────────────────────
+  // The stage door cannot save until this is filled in. Once you have made
+  // the KV namespace in the Cloudflare dashboard, copy its ID and paste the
+  // block below in, directly after the closing brace of "assets" above —
+  // remembering the comma at the end of that line.
+  //
+  //   ,
+  //   "kv_namespaces": [
+  //     { "binding": "CONTENT", "id": "paste-the-namespace-id-here" }
+  //   ]
+  //
+  // The ID is not a secret; it is only a name for the namespace.
+}

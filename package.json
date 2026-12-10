@@ -1,0 +1,13 @@
+{
+  "name": "c-dramatics",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website for C Dramatics. Website by Cayden Scicluna.",
+  "devDependencies": {
+    "wrangler": "4.172.1"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}

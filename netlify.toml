@@ -1,0 +1,18 @@
+# Netlify reads this. The site itself is the files in site/; the stage door's
+# back end is the function in netlify/functions/.
+
+[build]
+  publish = "site"
+  command = "echo 'Nothing to build — this is a plain static site.'"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# The website calls /api. On Cloudflare that is served directly; here it maps
+# onto the Netlify function, so one set of files runs on either host.
+[[redirects]]
+  from = "/api"
+  to = "/.netlify/functions/api"
+  status = 200
+  force = true

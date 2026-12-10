@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C Dramatics</title>
+<meta name="description" content="C Dramatics is a new amateur theatre company. Our first show opens in December 2027, and we are looking for people to put it on.">
+<meta property="og:title" content="C Dramatics">
+<meta property="og:description" content="Fejn il-Ħolm, Isir Realtà — a new amateur theatre company. First curtain, December 2027.">
+<meta property="og:image" content="assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="author" content="Cayden Scicluna">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="artifact-thumbnail" href="assets/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Archivo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <div class="bar__in">
+    <a class="mark" href="#top">
+      <img src="assets/masks.webp" alt="" width="44" height="44" aria-hidden="true">
+      <span class="mark__text">
+        <span class="mark__name">C Dramatics</span>
+        <span class="mark__tag">Fejn il-Ħolm, Isir Realtà</span>
+      </span>
+    </a>
+
+    <button class="bar__toggle" id="menuBtn" aria-expanded="false" aria-controls="nav">
+      <span class="bar__bars" aria-hidden="true"></span>
+      <span class="sr">Menu</span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#first-show">First show</a>
+      <a href="#about">About</a>
+      <a href="#plan">The plan</a>
+      <a href="#record">The record</a>
+      <a href="#join">Join us</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ══ HERO ══════════════════════════════════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="hero__photo" aria-hidden="true"></div>
+  <div class="hero__rig" aria-hidden="true">
+    <span class="rig rig--amber"></span>
+    <span class="rig rig--steel"></span>
+    <span class="rig rig--spot"></span>
+  </div>
+
+  <div class="hero__in">
+    <img class="hero__logo" src="assets/masks.webp" width="370" height="370"
+         alt="The comedy and tragedy masks of the C Dramatics emblem, one gold and one blue.">
+
+    <h1 class="hero__name">C&nbsp;Dramatics</h1>
+
+    <p class="hero__mt">Fejn il-Ħolm, Isir Realtà</p>
+    <p class="hero__en">Where dreams become reality</p>
+
+    <hr class="rule rule--wide">
+
+    <p class="hero__blurb">
+      A new amateur theatre company in <span class="fill" data-field="base">Malta</span>.
+      Comedy, tragedy, and everything that happens between the two.
+    </p>
+
+    <p class="hero__date" data-field="heroDate">First curtain, December 2027</p>
+
+    <div class="btns">
+      <a class="btn btn--gold" href="#join">Join the company</a>
+      <a class="btn btn--ghost" href="#plan">See the plan</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FIRST SHOW ════════════════════════════════════════════════════ -->
+<section class="sec sec--steel" id="first-show">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <h2>Our first show</h2>
+      <p class="sec__sub">
+        We have a date. The play, the cast and the crew are all still to come, and that is
+        the whole invitation.
+      </p>
+    </div>
+
+    <article class="bill reveal">
+      <div class="bill__when">
+        <span class="bill__mon" data-field="showMonth">December</span>
+        <span class="bill__day fill" data-field="showDay">TBC</span>
+        <span class="bill__yr" data-field="showYear">2027</span>
+      </div>
+
+      <div class="bill__what">
+        <p class="bill__kicker">Our first production</p>
+        <h3 class="bill__title" data-field="showTitle">Title to be announced</h3>
+        <p class="bill__by" data-field="showBy">To be announced</p>
+        <p class="bill__note" data-field="showNote">
+          We are reading widely and arguing happily about what our first play should be.
+          Whatever wins, it will be cast from whoever walks through the door between now
+          and then.
+        </p>
+        <dl class="facts">
+          <div><dt>Venue</dt><dd class="fill" data-field="showVenue">To be confirmed</dd></div>
+          <div><dt>Curtain</dt><dd class="fill" data-field="showCurtain">To be confirmed</dd></div>
+          <div><dt>Auditions</dt><dd class="fill" data-field="showAuditions">To be confirmed</dd></div>
+        </dl>
+        <a class="btn btn--gold btn--sm" href="#join">Be part of it</a>
+      </div>
+    </article>
+
+
+    <aside class="box reveal" id="box-office">
+      <h3 class="box__h">Box office</h3>
+      <div class="box__body">
+        <div class="box__lines">
+          <p class="box__status" data-field="ticketStatus">Tickets are not on sale yet.</p>
+          <dl class="box__facts">
+            <div><dt>On sale</dt><dd class="fill" data-field="ticketOnSale">To be announced</dd></div>
+            <div><dt>Prices</dt><dd class="fill" data-field="ticketPrice">To be announced</dd></div>
+          </dl>
+        </div>
+        <div class="box__act">
+          <a class="btn btn--gold" id="buyBtn" hidden>Buy tickets</a>
+          <a class="btn btn--ghost btn--sm" id="tellMe" href="#join">Tell me when they go on sale</a>
+        </div>
+      </div>
+    </aside>
+
+    <p class="count reveal" id="count" hidden></p>
+  </div>
+</section>
+
+<!-- ══ ABOUT ═════════════════════════════════════════════════════════ -->
+<section class="sec sec--amber" id="about">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <h2>Who we are</h2>
+    </div>
+
+    <div class="cols">
+      <div class="cols__a reveal">
+        <p class="lede">
+          C Dramatics is new. We started in <span class="fill" data-field="started">2026</span> with a handful of
+          people, a name we like, and a date to work towards.
+        </p>
+        <p>
+          Between here and that first curtain there is a play to choose, a company to cast,
+          a set to build and a great deal to learn. Most of us have not done this before,
+          which is rather the point of starting a company rather than joining one.
+        </p>
+        <p>
+          Nobody is paid. Everyone is welcome — on stage, backstage, or in the audience when
+          we finally get there.
+        </p>
+      </div>
+
+      <aside class="cols__b reveal">
+        <h3 class="side__h">At a glance</h3>
+        <dl class="facts facts--stack">
+          <div><dt>Started</dt><dd class="fill" data-field="started">2026</dd></div>
+          <div><dt>First show</dt><dd data-field="showWhen">December 2027</dd></div>
+          <div><dt>Members</dt><dd class="fill" data-field="members">A handful, and growing</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ══ THE PLAN ══════════════════════════════════════════════════════ -->
+<section class="sec sec--dim" id="plan">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <h2>The road to opening night</h2>
+    </div>
+
+    <ol class="road">
+      <li class="road__step reveal">
+        <span class="road__when">Now</span>
+        <div class="road__body">
+          <h3>Finding our people</h3>
+          <p>Open evenings, play readings and a lot of tea. No experience asked for and
+             nothing to prepare.</p>
+        </div>
+      </li>
+      <li class="road__step reveal">
+        <span class="road__when fill">Early 2027</span>
+        <div class="road__body">
+          <h3>Choosing the play</h3>
+          <p>Shortlist, read it aloud, check what the rights cost and whether we can
+             actually stage it.</p>
+        </div>
+      </li>
+      <li class="road__step reveal">
+        <span class="road__when fill">Spring 2027</span>
+        <div class="road__body">
+          <h3>Auditions and casting</h3>
+          <p>Open to anyone. We read from the script in the room, then post the cast list
+             within the week.</p>
+        </div>
+      </li>
+      <li class="road__step reveal">
+        <span class="road__when fill">Summer 2027</span>
+        <div class="road__body">
+          <h3>Rehearsals begin</h3>
+          <p>Blocking, lines, and the long honest middle where it stops being an idea and
+             starts being a play.</p>
+        </div>
+      </li>
+      <li class="road__step reveal">
+        <span class="road__when fill">Autumn 2027</span>
+        <div class="road__body">
+          <h3>Build and tech</h3>
+          <p>Set construction, the get-in, lighting plot, costume fittings and a tech
+             weekend nobody forgets.</p>
+        </div>
+      </li>
+      <li class="road__step road__step--last reveal">
+        <span class="road__when">December 2027</span>
+        <div class="road__body">
+          <h3>Opening night</h3>
+          <p>House lights down. Everything above was for this.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══ THE RECORD ══════════════════════════════════════ -->
+<section class="sec sec--amber" id="record">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <h2>The record</h2>
+      <p class="sec__sub">
+        Every show we put on, kept here afterwards with the photographs.
+      </p>
+    </div>
+
+    <div class="records" id="records">
+      <p class="records__none">
+        Nothing to show yet. Our first production opens in December 2027, and this
+        is where it will live once the set is struck.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ JOIN ══════════════════════════════════════════════════════════ -->
+<section class="sec sec--call" id="join">
+  <div class="wrap wrap--narrow">
+    <h2 class="call__h reveal">We are casting our first company</h2>
+    <p class="call__p reveal">
+      You do not need experience, a drama school or a monologue ready. You need a free
+      evening and the nerve to walk in. Tell us what you would like to try — or that you
+      have no idea, which is also a fine answer.
+    </p>
+    <form class="ask reveal" id="ask" novalidate>
+      <div class="ask__grid">
+        <p class="ask__field">
+          <label for="askName">Your name</label>
+          <input id="askName" type="text" autocomplete="name">
+        </p>
+        <p class="ask__field">
+          <label for="askContact">Email or phone</label>
+          <input id="askContact" type="text" autocomplete="email">
+        </p>
+        <p class="ask__field ask__field--wide">
+          <label for="askWhat">What would you like to try?</label>
+          <select id="askWhat">
+            <option>Not sure yet, tell me more</option>
+            <option>On stage</option>
+            <option>Backstage</option>
+            <option>Front of house</option>
+            <option>Anything that needs doing</option>
+          </select>
+        </p>
+        <p class="ask__field ask__field--wide">
+          <label for="askNote">Anything we should know</label>
+          <textarea id="askNote" rows="4"></textarea>
+          <span class="ask__hint">Nights you cannot do, access needs, never been on a stage in your life — all useful, none of it a problem.</span>
+        </p>
+      </div>
+      <div class="ask__foot">
+        <button class="btn btn--gold" type="submit">Send by email</button>
+        <a class="btn btn--ghost btn--sm" href="#plan">See the plan</a>
+      </div>
+      <p class="ask__status" id="askStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ══ CONTACT ═══════════════════════════════════════════════════════ -->
+<section class="sec sec--dim" id="contact">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <h2>Find us</h2>
+    </div>
+
+    <div class="contact">
+      <div class="contact__block reveal">
+        <h3>Email</h3>
+        <p><a class="link fill" data-field="email" data-mailto href="mailto:cdramaticsmalta@gmail.com">cdramaticsmalta@gmail.com</a></p>
+        <p class="contact__small">We read everything and reply within a week.</p>
+      </div>
+      <div class="contact__block reveal" id="followBlock">
+        <h3>Follow</h3>
+        <ul class="social">
+          <li>
+            <a class="soc fill" data-link="facebook" href="https://www.facebook.com/profile.php?id=61597353295343" rel="noopener" aria-label="C Dramatics on Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.5-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.9h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="soc fill" data-link="instagram" href="https://www.instagram.com/cdramatics.official/" rel="noopener" aria-label="C Dramatics on Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="17.3" cy="6.7" r="1.25" fill="currentColor"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="soc fill" data-link="tiktok" href="https://www.tiktok.com/@c.dramatics" rel="noopener" aria-label="C Dramatics on TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M16.9 2h-3.2v13.3a2.5 2.5 0 1 1-2.1-2.47V9.5a5.8 5.8 0 1 0 5.3 5.78V8.93a7.2 7.2 0 0 0 4.1 1.3V7.03a4.2 4.2 0 0 1-4.1-4.2V2Z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="soc fill" data-link="youtube" href="https://www.youtube.com/@C-Dramatics" rel="noopener" aria-label="C Dramatics on YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <rect x="1.6" y="4.9" width="20.8" height="14.2" rx="4.3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path fill="currentColor" d="M10.2 8.9v6.2l5.3-3.1z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="assets/masks.webp" alt="" width="46" height="46" aria-hidden="true">
+    <div>
+      <p class="foot__name">C Dramatics</p>
+      <p class="foot__mt">Fejn il-Ħolm, Isir Realtà</p>
+    </div>
+    <div class="foot__legal">
+      <p>© <span id="yr">2026</span> C Dramatics</p>
+      <p class="foot__by">Website by Cayden Scicluna</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
