@@ -19,10 +19,10 @@
   // the KV namespace in the Cloudflare dashboard, copy its ID and paste the
   // block below in, directly after the closing brace of "assets" above —
   // remembering the comma at the end of that line.
-  //
-  //   ,
-  //   "kv_namespaces": [
-  //     { "binding": "CONTENT", "id": "52e8283c034e43b59caa14acd8205cd0" }
+  
+     ,
+     "kv_namespaces": [
+       { "binding": "CONTENT", "id": "52e8283c034e43b59caa14acd8205cd0" }
   //   ]
   //
   // The ID is not a secret; it is only a name for the namespace.
