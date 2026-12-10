@@ -156,12 +156,9 @@
     var save = el('button', 'btn btn--gold btn--sm', 'Save changes');
     save.type = 'button';
     save.addEventListener('click', doSave);
-    var copy = el('button', 'btn btn--ghost btn--sm', 'Copy for publishing');
-    copy.type = 'button';
-    copy.addEventListener('click', doCopy);
     var status = el('p', 'sd__status');
     status.setAttribute('role', 'status');
-    foot.appendChild(save); foot.appendChild(copy); foot.appendChild(status);
+    foot.appendChild(save); foot.appendChild(status);
     foot.hidden = true;
     p.appendChild(foot);
 
@@ -212,7 +209,7 @@
     panel._foot.hidden = true;
 
     var timer = setTimeout(function () {
-      message('No answer from claude.ai', [
+      message('No answer from the server', [
         'The page could not reach the service behind this door. Close it, reload, and try again.'
       ]);
     }, 10000);
@@ -339,7 +336,7 @@
       if (String(err && err.message) === 'signed-out') {
         panel._who.textContent = 'Not signed in';
         message('Sign in first', [
-          'This door checks with claude.ai, so you need to be signed in to it in this browser.',
+          'You need to be signed in to edit the site in this browser.',
           'Sign in, open the page again, and tap the masks five times.'
         ]);
       } else {
@@ -684,11 +681,10 @@
       panel._save.textContent = 'Download content.json';
     } else {
       body.appendChild(el('p', 'sd__intro',
-        'Changes show on the page straight away for anyone signed in to claude.ai. ' +
-        'To put them in front of everyone, use Copy for publishing and paste the result to Claude.'));
+        'Changes go live on your site the moment you save.'));
     }
 
-    if (!lock) {
+    if (!backend && !lock) {
       var warn = el('div', 'sd__warn');
       warn.appendChild(el('strong', null, 'No password set.'));
       warn.appendChild(document.createTextNode(
@@ -737,10 +733,10 @@
 
     if (backend) {
       fs.appendChild(el('p', 'sd__note',
-        'Your password is kept by Netlify, not by this page, which is what makes '
-        + 'it worth having. To change it, go to your site on netlify.com, then Site '
-        + 'configuration, Environment variables, and edit STAGE_DOOR_PASSWORD. '
-        + 'The change takes effect on the next deploy.'));
+        'Your password is kept by Cloudflare, not by this page, which is what makes '
+        + 'it worth having. To change it, open the c-dramatics Worker in the Cloudflare '
+        + 'dashboard, go to Settings, then Variables and Secrets, and edit '
+        + 'STAGE_DOOR_PASSWORD. The change takes effect after the Worker redeploys.'));
       return fs;
     }
     fs.appendChild(el('p', 'sd__note', lock
@@ -950,23 +946,5 @@
       ta.focus(); ta.select();
       say('The browser would not download it. Copy the text at the top and save it as content.json.', 'bad');
     }
-  }
-
-  function doCopy() {
-    var text = JSON.stringify(collect(), null, 2);
-    var done = function () { say('Copied. Paste it to Claude to bake it into the page.', 'good'); };
-    var failed = function () {
-      var ta = document.createElement('textarea');
-      ta.className = 'sd__dump';
-      ta.value = text; ta.readOnly = true;
-      panel._body.insertBefore(ta, panel._body.firstChild);
-      ta.focus(); ta.select();
-      say('Could not reach the clipboard — copy the text at the top of the panel.', 'bad');
-    };
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done, failed);
-      } else { failed(); }
-    } catch (e) { failed(); }
   }
 })();
