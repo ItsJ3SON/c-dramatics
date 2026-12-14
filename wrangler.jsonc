@@ -1,0 +1,37 @@
+{
+  // C Dramatics — Cloudflare Workers configuration.
+  //
+  // "assets" is the website itself: everything in site/ is served directly,
+  // fast, without running any code. "main" is the small bit of code that
+  // handles /api — the stage door's saves, and the casting form.
+
+  "name": "c-dramatics",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS"
+  },
+
+  // Where the content, the photographs and the casting enquiries are kept.
+  // The ID is not a secret; it is only a name for the namespace.
+  "kv_namespaces": [
+    { "binding": "CONTENT", "id": "52e8283c034e43b59caa14acd8205cd0" }
+  ],
+
+  // Lets the Worker send you an email when someone fills in the casting
+  // form. It needs no key or password — the binding is the permission.
+  "send_email": [
+    { "name": "EMAIL" }
+  ],
+
+  // Who the casting emails go to, and who they come from. The "from"
+  // address must be on a domain you have onboarded for sending in
+  // Cloudflare; the mailbox itself does not have to exist. The "to"
+  // address must be verified in Cloudflare as a destination.
+  "vars": {
+    "ENQUIRY_TO": "cdramaticsmalta@gmail.com",
+    "ENQUIRY_FROM": "casting@cdramatics.com"
+  }
+}
