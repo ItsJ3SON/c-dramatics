@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage door — C Dramatics</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://cdramatics.com/">
+<link rel="alternate" hreflang="en" href="https://cdramatics.com/">
+<link rel="alternate" hreflang="mt" href="https://cdramatics.com/mt/">
+<link rel="alternate" hreflang="x-default" href="https://cdramatics.com/">
+<meta property="og:title" content="C Dramatics — a new amateur theatre company in Malta">
+<meta property="og:description" content="Fejn il-Ħolm, Isir Realtà — a new amateur theatre company. First curtain, December 2027.">
+<meta property="og:image" content="https://cdramatics.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://cdramatics.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="author" content="Cayden Scicluna">
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/styles.css">
+<script>
+// The typefaces come from Google, which lets Google see the request. We do
+// not make it until the reader has said yes. Everything still reads without
+// them: the stacks in styles.css fall back to what is already on the device.
+(function(){
+  try{
+    if(localStorage.getItem('cd-fonts')!=='yes') return;
+  }catch(e){ return; }
+  var l=document.createElement('link');
+  l.rel='stylesheet';
+  l.href='https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Archivo:wght@300;400;500;600;700&display=swap';
+  document.head.appendChild(l);
+})();
+</script>
+</head>
+<body data-page="index" data-lang="en">
+
+<div class="grain" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <div class="bar__in">
+    <a class="mark" href="/">
+      <img src="/assets/masks.webp" alt="" width="44" height="44" aria-hidden="true">
+      <span class="mark__text">
+        <span class="mark__name">C Dramatics</span>
+        <span class="mark__tag">Fejn il-Ħolm, Isir Realtà</span>
+      </span>
+    </a>
+
+    <button class="bar__toggle" id="menuBtn" aria-expanded="false" aria-controls="nav">
+      <span class="bar__bars" aria-hidden="true"></span>
+      <span class="sr">Menu</span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/plan">The plan</a>
+      <a href="/record">The record</a>
+      <a href="/join">Join us</a>
+      <a href="/contact" class="nav__cta">Contact</a>
+      <span class="lang nav__lang" role="group" aria-label="Language"><a class="lang__off" href="/mt/" lang="mt" hreflang="mt">MLT</a><span class="lang__bar" aria-hidden="true">|</span><span class="lang__on" aria-current="true">ENG</span></span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap pagehead">
+  <h1>Stage door</h1>
+  <p>Everything on the site that changes: the show, the box office, the record, and who has written in.</p>
+</div>
+
+<section class="sec sec--dim">
+  <div class="wrap">
+    <div id="stage-host"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <img src="/assets/masks.webp" alt="" width="54" height="54" aria-hidden="true">
+        <p class="foot__name">C Dramatics</p>
+        <p class="foot__mt">Fejn il-Ħolm, Isir Realtà</p>
+      </div>
+
+      <nav class="foot__col" aria-label="Explore">
+        <h2 class="foot__h">Explore</h2>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/plan">The plan</a></li>
+          <li><a href="/record">The record</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot__col" aria-label="Get involved">
+        <h2 class="foot__h">Get involved</h2>
+        <ul>
+          <li><a href="/join">Join the company</a></li>
+          <li><a href="/contact#news">Keep me posted</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot__col">
+        <h2 class="foot__h">Get in touch</h2>
+        <ul>
+          <li><a class="fill" data-field="email" data-mailto href="mailto:cdramaticsmalta@gmail.com">cdramaticsmalta@gmail.com</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+        <ul class="social">
+          <li>
+            <a class="soc fill" data-link="facebook" href="https://www.facebook.com/profile.php?id=61597353295343" rel="noopener" aria-label="C Dramatics on Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.5-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.9h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="soc fill" data-link="instagram" href="https://www.instagram.com/cdramatics.official/" rel="noopener" aria-label="C Dramatics on Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.25" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="soc fill" data-link="tiktok" href="https://www.tiktok.com/@c.dramatics" rel="noopener" aria-label="C Dramatics on TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.9 2h-3.2v13.3a2.5 2.5 0 1 1-2.1-2.47V9.5a5.8 5.8 0 1 0 5.3 5.78V8.93a7.2 7.2 0 0 0 4.1 1.3V7.03a4.2 4.2 0 0 1-4.1-4.2V2Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="soc fill" data-link="youtube" href="https://www.youtube.com/@C-Dramatics" rel="noopener" aria-label="C Dramatics on YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1.6" y="4.9" width="20.8" height="14.2" rx="4.3" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M10.2 8.9v6.2l5.3-3.1z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__legal">
+      <p>&copy; <span id="yr">2026</span> C Dramatics</p>
+      <p><a href="/privacy">Privacy</a></p>
+      <p><span class="lang foot__lang" role="group" aria-label="Language"><a class="lang__off" href="/mt/" lang="mt" hreflang="mt">MLT</a><span class="lang__bar" aria-hidden="true">|</span><span class="lang__on" aria-current="true">ENG</span></span></p>
+      <p><button type="button" class="foot__link" id="consentOpen">Cookies and fonts</button></p>
+      <p class="foot__by">Website by Cayden Scicluna</p>
+    </div>
+  </div>
+</footer>
+
+<div class="consent" id="consent" hidden>
+  <div class="consent__in">
+    <div class="consent__text">
+      <h2 class="consent__h">Before you read on</h2>
+      <p>This site sets nothing on your device and counts nobody. The one outside thing it does is fetch its typefaces from Google, which lets Google see that your browser asked for them. You can say no and the page will use the ones already on your device.</p>
+      <p class="consent__more" id="consentMore" hidden>Nothing else is loaded from anywhere else: no analytics, no advertising, no tracking of any kind. Your choice is remembered in this browser alone and you can change it at the bottom of any page.</p>
+      <p class="consent__now" id="consentNow" hidden></p>
+    </div>
+    <div class="consent__act">
+      <button type="button" class="btn btn--gold btn--sm" id="consentYes">Allow the typefaces</button>
+      <button type="button" class="btn btn--ghost btn--sm" id="consentNo">Use my own</button>
+      <button type="button" class="foot__link" id="consentMoreBtn">What is this?</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// What a page shows when a field is not on it. The About page has no
+// month or year of its own, but still prints "First show".
+window.CD_D = {"showMonth":"December","showDay":"TBC","showYear":"2027"};
+window.CD_T = {"hero":{"datePre":"First curtain, "},"count":{"days":" days to opening night.","day":" day to opening night.","tonight":"Tonight."},"join":{"sending":"Sending…","needName":"Add your name, so we know who we are replying to.","needContact":"Add an email address or a phone number, or we cannot answer you.","sent":"Sent — thank you. We will be in touch at ","tooSoon":"That one is already on its way. Give it a moment before sending another."},"sub":{"sending":"Signing you up…","needEmail":"We need an email address to write to.","badEmail":"That does not look like an email address.","needConsent":"Tick the box and we can add you.","done":"You are on the list. Thank you.","tooSoon":"You are already on your way onto the list. Give it a moment."},"joinPage":{"sending":"Sending…","needFirst":"We need a first name.","needLast":"We need a surname.","needEmail":"We need an email address to reply to.","badEmail":"That does not look like an email address.","needPrivacy":"Please tick to say you have read how we handle your details.","needTerms":"Please tick the last box to continue.","cvTooBig":"That file is over 3 MB. Send a smaller one, or leave it out and email it to us later.","cvWrongType":"That needs to be a PDF.","sent":"Thank you. We have you down, and we will be in touch.","tooSoon":"That one is already on its way. Give it a moment.","failed":"That did not go through. Email us instead and we will add you by hand."},"contactForm":{"sending":"Sending…","needSubject":"Give it a subject so we know what it is about.","needMessage":"Write us a line and we will answer it.","sent":"Sent. We read everything and reply within a week.","tooSoon":"That one is already on its way. Give it a moment.","failed":"That did not go through. Email us directly at ","cvTooBig":"That file is over 3 MB. Send a smaller one, or leave it out and email it to us later.","cvWrongType":"That needs to be a PDF."},"consent":{"onNow":"Typefaces are being loaded from Google.","offNow":"Typefaces are coming from your own device."}};
+</script>
+<script src="/script.js"></script>
+<script src="/admin.js"></script>
+
+</body>
+</html>
